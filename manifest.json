@@ -1,0 +1,15 @@
+{
+  "name": "SRC Facilities Fleet & Equipment Log",
+  "short_name": "SRC Fleet",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f2942",
+  "theme_color": "#0f2942",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1995/1995470.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

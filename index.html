@@ -478,6 +478,7 @@
 
   <script>
     const GAS_API_URL = "https://script.google.com/macros/s/AKfycbwZr1uEdSPHCd5Ze8NFVHBqtZpWH3p3Tm-uLylDFSTjDxZZUgIfvwlfYMZkgzqBda1-/exec";
+    const API_SECRET = "SRC-HA-9f8a7d6c5e4b3a2f1d0c9b8a7e6f5d4c";
 
     let state = {
       gasUrl: GAS_API_URL,
@@ -524,7 +525,11 @@
       const res = await fetch(state.gasUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(Object.assign({ email: state.email, passcode: state.passcode }, payload)),
+        body: JSON.stringify(Object.assign({
+          apiSecret: API_SECRET,
+          email: state.email,
+          passcode: state.passcode
+        }, payload)),
         redirect: 'follow'
       });
       return await res.json();
